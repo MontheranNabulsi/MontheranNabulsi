@@ -1,4 +1,4 @@
-# About Me As A C
+# About Me As A Computer
 
 ##  Tools & Technologies
 
