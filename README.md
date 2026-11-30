@@ -1,4 +1,4 @@
-# About Me => As "Computer Engineer"
+# About Me  As "Computer Engineer"
 
 ##  Tools & Technologies
 
