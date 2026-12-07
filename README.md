@@ -1,4 +1,4 @@
-# About Me  As "Computer Engineer"
+# Beyond The Code, Into The Possibilities | Computer Engineer | Exploring The Future Of Intelligent Systems
 
 ##  Tools & Technologies
 
