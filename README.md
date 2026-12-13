@@ -1,5 +1,4 @@
 
-# 👋 Hi, I'm Monther Nabulsi
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Monther%20Nabulsi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineer%20%7C%20Exploring%20Intelligent%20Systems&descAlignY=58&descSize=16" width="100%" />
