@@ -56,6 +56,7 @@
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/MontheranNabulsi)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+[![Monday.com](https://img.shields.io/badge/Monday.com-6161FF?style=for-the-badge&logo=mondaydotcom&logoColor=white)](https://monday.com/)
 
 </td>
 <td valign="top" width="33%">
