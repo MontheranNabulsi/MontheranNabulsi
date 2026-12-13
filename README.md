@@ -90,14 +90,4 @@
 
 ---
 
-<h2 align="center">🐍 GitHub Contribution Snake</h2>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MontheranNabulsi/MontheranNabulsi/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
-</p>
-
----
-
-<p align="center">
-  <i>Beyond the code, into the possibilities.</i>
-</p>
