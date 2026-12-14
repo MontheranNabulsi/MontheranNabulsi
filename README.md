@@ -1,8 +1,9 @@
 
-
+***
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Monther%20Nabulsi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Engineer%20%7C%20Exploring%20Intelligent%20Systems&descAlignY=58&descSize=16" width="100%" />
 </p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Engineer;AI+Engineering+Enthusiast;Full-Stack+%26+Mobile+Developer;Exploring+Intelligent+Systems" />
