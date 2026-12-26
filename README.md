@@ -79,15 +79,5 @@
   <img src="https://img.shields.io/badge/Matplotlib-20232A?style=for-the-badge&logo=python&logoColor=3776AB"/>
 </p>
 
----
-
-<h2 align="center">📊 GitHub Contributions</h2>
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MontheranNabulsi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MontheranNabulsi&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
 
 
