@@ -20,64 +20,19 @@
 
 ---
 
-<h2 align="center">⚙️ Skills & Tools</h2>
-
-<h3 align="center">💻 Programming Languages</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp&theme=dark" />
-</p>
-
-<h3 align="center">🎨 Frontend Development</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind,vite&theme=dark" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Expo-20232A?style=for-the-badge&logo=expo&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React_Router-20232A?style=for-the-badge&logo=reactrouter&logoColor=CA4245"/>
-  <img src="https://img.shields.io/badge/shadcn%2Fui-20232A?style=for-the-badge&logo=shadcnui&logoColor=white"/>
-</p>
-
-<h3 align="center">⚙️ Backend Development</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase&theme=dark" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/REST_API-20232A?style=for-the-badge&logo=fastapi&logoColor=009688"/>
-  <img src="https://img.shields.io/badge/Zod-20232A?style=for-the-badge&logo=zod&logoColor=3E67B1"/>
-  <img src="https://img.shields.io/badge/Kysely-20232A?style=for-the-badge&logo=typescript&logoColor=3178C6"/>
-</p>
-
-<h3 align="center">🗄️ Databases</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres&theme=dark" />
-</p>
-
-<h3 align="center">🚀 Tools & Project Management</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,npm&theme=dark" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Jira-20232A?style=for-the-badge&logo=jira&logoColor=2684FF"/>
-  <img src="https://img.shields.io/badge/Monday.com-20232A?style=for-the-badge&logo=mondaydotcom&logoColor=6161FF"/>
-  <img src="https://img.shields.io/badge/GitHub_Pages-20232A?style=for-the-badge&logo=githubpages&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude_Code-20232A?style=for-the-badge&logo=anthropic&logoColor=D97757"/>
-</p>
-
-<h3 align="center">🧪 Testing & Code Quality</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/Vitest-20232A?style=for-the-badge&logo=vitest&logoColor=6E9F18"/>
-  <img src="https://img.shields.io/badge/ESLint-20232A?style=for-the-badge&logo=eslint&logoColor=4B32C3"/>
-  <img src="https://img.shields.io/badge/Prettier-20232A?style=for-the-badge&logo=prettier&logoColor=F7B93E"/>
-  <img src="https://img.shields.io/badge/Lighthouse-20232A?style=for-the-badge&logo=lighthouse&logoColor=F44B21"/>
-</p>
-
-<h3 align="center">📚 AI & Data Science</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
-  <img src="https://img.shields.io/badge/NumPy-20232A?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
-  <img src="https://img.shields.io/badge/Matplotlib-20232A?style=for-the-badge&logo=python&logoColor=3776AB"/>
-</p>
-
+### 👨‍💻 Tools and Technologies
+ 
+| C# | Java | JavaScript | Python | Other |
+|---|---|---|---|---|
+| <img alt="C#" src="https://custom-icon-badges.demolab.com/badge/C%23-239120.svg?logo=cshrp&logoColor=white" height="20"> <br> <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4.svg?logo=dotnet&logoColor=white" height="20"> <br> <img alt="NuGet" src="https://img.shields.io/badge/NuGet-004880.svg?logo=nuget&logoColor=white" height="20"> | <img alt="Java" src="https://img.shields.io/badge/Java-007396.svg?logo=openjdk&logoColor=white" height="20"> <br> <img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162.svg?logo=junit5&logoColor=white" height="20"> <br> <img alt="IntelliJ" src="https://img.shields.io/badge/IntelliJ-000000.svg?logo=intellijidea&logoColor=white" height="20"> | <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black" height="20"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6.svg?logo=typescript&logoColor=white" height="20"> <br> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D.svg?logo=nodedotjs&logoColor=white" height="20"> <img alt="Express.js" src="https://img.shields.io/badge/Express.js-404D59.svg?logo=express&logoColor=white" height="20"> <br> <img alt="React" src="https://img.shields.io/badge/React-20232A.svg?logo=react&logoColor=61DAFB" height="20"> <img alt="React Native" src="https://img.shields.io/badge/React%20Native-20232A.svg?logo=react&logoColor=61DAFB" height="20"> <br> <img alt="Expo" src="https://img.shields.io/badge/Expo-000020.svg?logo=expo&logoColor=white" height="20"> <img alt="React Router" src="https://img.shields.io/badge/React%20Router-CA4245.svg?logo=reactrouter&logoColor=white" height="20"> <br> <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031.svg?logo=angular&logoColor=white" height="20"> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4.svg?logo=tailwindcss&logoColor=white" height="20"> <br> <img alt="shadcn/ui" src="https://img.shields.io/badge/shadcn%2Fui-000000.svg?logo=shadcnui&logoColor=white" height="20"> <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF.svg?logo=vite&logoColor=white" height="20"> <br> <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6.svg?logo=css&logoColor=white" height="20"> <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26.svg?logo=html5&logoColor=white" height="20"> <img alt="npm" src="https://img.shields.io/badge/npm-CB3837.svg?logo=npm&logoColor=white" height="20"> <br> <img alt="Zod" src="https://img.shields.io/badge/Zod-3E67B1.svg?logo=zod&logoColor=white" height="20"> <img alt="Kysely" src="https://img.shields.io/badge/Kysely-3178C6.svg?logo=typescript&logoColor=white" height="20"> <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18.svg?logo=vitest&logoColor=white" height="20"> <br> <img alt="ESLint" src="https://img.shields.io/badge/ESLint-4B32C3.svg?logo=eslint&logoColor=white" height="20"> <img alt="Prettier" src="https://img.shields.io/badge/Prettier-F7B93E.svg?logo=prettier&logoColor=black" height="20"> | <img alt="Python" src="https://img.shields.io/badge/Python-14354C.svg?logo=python&logoColor=white" height="20"> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688.svg?logo=fastapi&logoColor=white" height="20"> <br> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243.svg?logo=numpy&logoColor=white" height="20"> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458.svg?logo=pandas&logoColor=white" height="20"> <br> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E.svg?logo=scikitlearn&logoColor=white" height="20"> <br> <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00.svg?logo=tensorflow&logoColor=white" height="20"> <br> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C.svg?logo=pytorch&logoColor=white" height="20"> <br> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C.svg?logo=python&logoColor=white" height="20"> | <img alt="SQL" src="https://img.shields.io/badge/SQL-4169E1.svg" height="20"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C.svg?logo=cplusplus&logoColor=white" height="20"> |
+ 
+| Databases |
+|---|
+| <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192.svg?logo=postgresql&logoColor=white" height="20"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-4EA94B.svg?logo=mongodb&logoColor=white" height="20"> <br> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1.svg?logo=mysql&logoColor=white" height="20"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00.svg?logo=firebase&logoColor=white" height="20"> <br> <img alt="pgvector" src="https://img.shields.io/badge/pgvector-4169E1.svg?logo=postgresql&logoColor=white" height="20"> <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-2E7D32.svg?logo=postgresql&logoColor=white" height="20"> |
+ 
+| Office | PM & VC | AI | DevOps | Other |
+|---|---|---|---|---|
+| <img alt="Word" src="https://img.shields.io/badge/Word-2B579A.svg" height="20"> <img alt="Excel" src="https://img.shields.io/badge/Excel-217346.svg" height="20"> <br> <img alt="PowerPoint" src="https://img.shields.io/badge/PowerPoint-B7472A.svg" height="20"> <br> <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420.svg?logo=ubuntu&logoColor=white" height="20"> | <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC.svg?logo=jira&logoColor=white" height="20"> <br> <img alt="Monday.com" src="https://img.shields.io/badge/Monday.com-6161FF.svg" height="20"> <br> <img alt="Git" src="https://img.shields.io/badge/Git-F05033.svg?logo=git&logoColor=white" height="20"> <br> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white" height="20"> | <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757.svg?logo=claude&logoColor=white" height="20"> <br> <img alt="RAG" src="https://img.shields.io/badge/RAG-6D28D9.svg" height="20"> <img alt="MCP" src="https://img.shields.io/badge/MCP-000000.svg?logo=modelcontextprotocol&logoColor=white" height="20"> <br> <img alt="Agentic Workflows" src="https://img.shields.io/badge/Agentic%20Workflows-7C3AED.svg" height="20"> <br> <img alt="Prompt Engineering" src="https://img.shields.io/badge/Prompt%20Engineering-A855F7.svg" height="20"> | <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED.svg?logo=docker&logoColor=white" height="20"> <br> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF.svg?logo=githubactions&logoColor=white" height="20"> <br> <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-222222.svg?logo=githubpages&logoColor=white" height="20"> | <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-00796B.svg" height="20"> <br> <img alt="Microservices" src="https://img.shields.io/badge/Microservices-455A64.svg" height="20"> <br> <img alt="Lighthouse" src="https://img.shields.io/badge/Lighthouse-F44B21.svg?logo=lighthouse&logoColor=white" height="20"> <br> <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-0078D4.svg" height="20"> |
+ 
 
 
